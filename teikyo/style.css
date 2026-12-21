@@ -63,3 +63,39 @@ h1{
   text-align: center;
 
 }
+
+/*表*/
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+  text-align: left;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(30, 64, 175, 0.12);
+}
+
+table th {
+  background: linear-gradient(90deg, #174A91, #2563EB);
+  color: white;
+  padding: 15px 20px;
+  font-weight: bold;
+}
+
+/* 表のデータ */
+table td {
+  padding: 14px 20px;
+  border-bottom: 1px solid #DBEAFE;
+  color: #334155;
+}
+
+/* 偶数行の背景色 */
+table tbody tr:nth-child(even) {
+  background-color: #EFF6FF;
+}
+
+/* 奇数行の背景色 */
+tbody tr:nth-child(odd) {
+  background-color: #FFFFFF;
+}
